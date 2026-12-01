@@ -10,7 +10,6 @@ result
 
 # IDE
 .idea/
-.vscode/
 *.iml
 
 # OS
