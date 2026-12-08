@@ -2,11 +2,15 @@
 
 สัปดาห์ที่ 1 · เกณฑ์คะแนนตาม Syllabus (อาจารย์แจ้งจุดตรวจในคาบ)
 
+- **ชื่อ-สกุล**: นายทรงพล อนันต์เนติกุล
+- **รหัสนักศึกษา**: 2413130028
+- **กลุ่มเรียน**: กลุ่ม 2 (อังคาร)
+
 ## ข้อมูลเครื่อง
 
-- **Flutter version** (ผลจาก `flutter --version`):
-- **ระบบปฏิบัติการ**: Windows 11 / Windows 10 / macOS
-- **ใช้เครื่อง**: โน้ตบุ๊กส่วนตัว / เครื่อง Lab
+- **Flutter version** (ผลจาก `flutter --version`): Flutter 3.50.1 • channel stable • Dart 3.14.0
+- **ระบบปฏิบัติการ**: NixOS (Linux)
+- **ใช้เครื่อง**: โน้ตบุ๊กส่วนตัว
 - **รันแอปบน**: Chrome / Emulator / มือถือจริง
 
 ## Checklist การติดตั้ง (ติ๊กโดยแก้ `[ ]` เป็น `[x]`)
@@ -14,7 +18,7 @@
 - [x] Flutter SDK (`flutter --version` ขึ้นเลขเวอร์ชัน)
 - [x] VS Code + extension Flutter
 - [x] Git (`git --version` ขึ้นเลขเวอร์ชัน)
-- [x] `flutter doctor` ขึ้น ✓ ที่ Flutter, Windows Version และ Chrome
+- [x] `flutter doctor` ขึ้น ✓ ที่ Flutter, Windows Version และ Chrome (ใช้ Linux จึงขึ้น Linux toolchain แทน Windows Version)
 - [x] Android Studio + Android SDK Command-line Tools (ช่วง B)
 
 ## สิ่งที่ต้องมีในโฟลเดอร์ L01 ตอนส่ง
