@@ -12,7 +12,7 @@ import 'screens/login_screen.dart';
 //   1 = หน้าฝึก พิมพ์ตามในคาบ (practice/first_page.dart)
 //   2 = Lab ข้อ 1–3 หน้า Login (screens/login_screen.dart)
 //   3 = Lab ข้อ 4–5 แก้จอล้น (broken/overflow_demo.dart)
-const int kScreen = 1;
+const int kScreen = 2;
 
 void main() {
   runApp(const MyApp());

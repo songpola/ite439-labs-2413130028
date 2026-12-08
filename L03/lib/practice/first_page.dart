@@ -12,7 +12,7 @@ class FirstPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Text('สวัสดี Flutter'),
+      body: Text('2413130028 นายทรงพล อนันต์เนติกุล'),
     );
   }
 }
